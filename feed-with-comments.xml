@@ -28,9 +28,9 @@
         <!-- The "generator" tag describes how this feed was created. If you're using this template, the only alteration you should make
             to this tag is to add "by [Your Name Here]" after "Handcrafted" at the beginning -->
         <generator>Handcrafted from Demu Open Source Template v0.1.1</generator>
-        <!-- The pubDate refers to the date and time the feed was originally published. Date and time should be in RFC-822 format. -->
+        <!-- The pubDate refers to the date and time the most recent item in the feed was published. Date and time should be in RFC-822 format. -->
         <pubDate>Sun, 03 Sep 2023 16:20:33 -0500</pubDate>
-        <!-- The "lastBuildDate" refers to the last time the feed was updated, also should be in RFC-822 -->
+        <!-- The "lastBuildDate" refers to the last time the feed was "built", it most often will match the pubDate above. also should be in RFC-822 -->
         <lastBuildDate>Tue, 05 Sep 2023 00:20:33 -0500</lastBuildDate>
         <!-- The "podcast:locked" tag describes which platforms/apps, if any, are disallowed from importing this feed. 
             For more info see https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md#locked -->
