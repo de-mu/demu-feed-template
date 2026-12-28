@@ -1,0 +1,20 @@
+<rss xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+    <channel>
+        <title>My Demu Band</title>
+        <itunes:author>My Demu Band</itunes:author>
+        <description>This feed is an example template XML file for a decentralized music (Demu) publisher feed. It describes an artist, band or label and links to each of their releases. Replace the contents with details from your own music project.</description>
+        <link>https://ableandthewolf.com</link>
+        <language>en</language>
+        <generator>Handcrafted from Demu Open Source Template v0.1.1</generator>
+        <lastBuildDate>Tue, 05 Sep 2023 00:20:33 -0500</lastBuildDate>
+        <podcast:guid>565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062</podcast:guid>
+        <image>
+            <url>https://pbs.twimg.com/profile_images/1566110862087278593/puLJTmxF_400x400.jpg</url>
+            <title>My Demu Band</title>
+            <link>https://ableandthewolf.com</link>
+        </image>
+        <podcast:medium>publisher</podcast:medium>
+        <podcast:person href="https://bowlafterbowl.com" img="https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg" group="writing" role="songwriter" feedGuid="86a27ba4-ef4f-5054-81b4-ae229715b3f1" feedUrl="https://example.com/person.xml">SirSpencer</podcast:person>
+        <podcast:remoteItem medium="music" rel="artist" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
+    </channel>
+</rss>

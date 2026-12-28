@@ -1,0 +1,19 @@
+<rss xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+    <channel>
+        <title>SirSpencer</title>
+        <description>This feed is an example template XML file for a decentralized music (Demu) person feed. It stands for one person and links to the releases they are credited on. Replace the contents with your own details.</description>
+        <link>https://bowlafterbowl.com</link>
+        <language>en</language>
+        <generator>Handcrafted from Demu Open Source Template v0.1.1</generator>
+        <lastBuildDate>Tue, 05 Sep 2023 00:20:33 -0500</lastBuildDate>
+        <podcast:guid>86a27ba4-ef4f-5054-81b4-ae229715b3f1</podcast:guid>
+        <image>
+            <url>https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg</url>
+            <title>SirSpencer</title>
+            <link>https://bowlafterbowl.com</link>
+        </image>
+        <podcast:medium>person</podcast:medium>
+        <podcast:remoteItem medium="publisher" rel="member" feedGuid="565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062" feedUrl="https://example.com/publisher.xml" />
+        <podcast:remoteItem medium="music" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" role="songwriter" group="writing" />
+    </channel>
+</rss>
