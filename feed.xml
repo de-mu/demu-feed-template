@@ -22,6 +22,9 @@
             <description>Demu Emu on My Demu Album art</description>
         </image>
         <podcast:medium>music</podcast:medium>
+        <podcast:publisher>
+            <podcast:remoteItem medium="publisher" feedGuid="565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062" feedUrl="https://example.com/publisher.xml" />
+        </podcast:publisher>
         <podcast:person href="https://twitter.com/demu_emu" img="https://pbs.twimg.com/profile_images/1566110862087278593/puLJTmxF_400x400.jpg" group="music" role="band">Demu Emu</podcast:person>
         <podcast:person href="https://bowlafterbowl.com" img="https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg" group="writing" role="songwriter">SirSpencer</podcast:person>
         <podcast:value type="lightning" method="keysend" suggested="0.000033333">

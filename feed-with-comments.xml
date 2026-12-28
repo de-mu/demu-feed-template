@@ -70,6 +70,16 @@
             tag's content.
             More information is available here: https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md#medium -->
         <podcast:medium>music</podcast:medium>
+        <!-- The "podcast:publisher" tag links this album to a "publisher feed". A publisher feed is a second RSS feed that describes the artist,
+            band or label and lists all of its releases. With this link, an app can go from this album to your other albums and singles. The tag
+            must contain exactly one "podcast:remoteItem" tag with a "medium" of publisher. The "feedGuid" attribute is the "podcast:guid" of the
+            publisher feed, and the "feedUrl" attribute is the address where the publisher feed is hosted. Change both to match your own publisher
+            feed. The link only counts when it goes both ways: the publisher feed must also list this album, or apps will discard the connection.
+            Use the publisher.xml template in this repo to make your publisher feed. If you do not have a publisher feed, remove this tag.
+            For more info see https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/tags/publisher.md -->
+        <podcast:publisher>
+            <podcast:remoteItem medium="publisher" feedGuid="565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062" feedUrl="https://example.com/publisher.xml" />
+        </podcast:publisher>
         <!-- The "person" tags describe people of note to the project in some way. This can include individual band members, the band as a whole,
             writers, producers, featured artists and more. Each one is like a "credit" with the person's name as the tag's content. The person tag
             has 4 attributes: "href" is a link to some landing page for that person (maybe a personal website or social profile), "img" is a link

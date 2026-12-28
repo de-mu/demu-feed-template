@@ -14,5 +14,11 @@ contributing to decentralized music projects and telling other artists about dec
   This is the same file as **feed.xml** with the addition of XML comments that explain the purpose of each tag. This feed is meant to
   provide more insight to beginners of RSS/XML. The comments will not affect the way the code works, but it is recommended
   that you remove them or use the clean **feed.xml** version when you go to publish your RSS feed live.
+3. **publisher.xml**
+  This is the clean template for a publisher feed. A publisher feed describes an artist, band or label and links to each of their
+  releases, so apps can show all of an artist's albums and singles together. You only need one publisher feed for all of your releases.
+  The `podcast:publisher` tag in **feed.xml** links an album back to it.
+4. **publisher-with-comments.xml**
+  This is the same file as **publisher.xml** with the addition of XML comments that explain the purpose of each tag.
 
 Instructional demo videos to come!

@@ -1,0 +1,48 @@
+<!-- This file is a "publisher feed". It is a second RSS feed that goes with your album feeds. It has no songs in it. Instead, it describes the
+     artist, band or label and lists every release they have published. Apps use it to show an artist page with all of your albums and singles.
+     You only need one publisher feed, no matter how many albums you release. Host it next to your album feeds.
+     For full documentation see https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/examples/publishers/publishers.md -->
+<rss xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+    <channel>
+        <!-- The "title" tag will contain the name of the artist, band or label. This is not an album title. -->
+        <title>My Demu Band</title>
+        <!-- The "itunes:author" tag should match the "itunes:author" tag of your album feeds. -->
+        <itunes:author>My Demu Band</itunes:author>
+        <!-- This "description" tag can be updated to tell listeners about the artist, band or label. -->
+        <description>This feed is an example template XML file for a decentralized music (Demu) publisher feed. It describes an artist, band or label and links to each of their releases. Replace the contents with details from your own music project.</description>
+        <!-- The "link" tag holds the main link you want listeners to visit. Usually a band website will be put here. -->
+        <link>https://ableandthewolf.com</link>
+        <!-- The "language" tag describes the language the feed is written in. See https://www.rssboard.org/rss-language-codes
+            for a full list of RSS Language codes. -->
+        <language>en</language>
+        <!-- The "generator" tag describes how this feed was created. If you're using this template, the only alteration you should make
+            to this tag is to add "by [Your Name Here]" after "Handcrafted" at the beginning -->
+        <generator>Handcrafted from Demu Open Source Template v0.1.1</generator>
+        <!-- The "lastBuildDate" refers to the last time the feed was "built". Update it each time you add a release to the list below.
+            Date and time should be in RFC-822 format. -->
+        <lastBuildDate>Tue, 05 Sep 2023 00:20:33 -0500</lastBuildDate>
+        <!-- The "podcast:guid" tag serves as a Globally Unique ID for the publisher feed itself. It is generated the same way as the guid of an
+            album feed, from the url of this publisher feed. Every album feed that links to this publisher feed must use this same value in the
+            "feedGuid" attribute of its "podcast:publisher" tag.
+            For an easy way to generate your feed's correct podcast:guid, use this tool from RSS Blue: https://tools.rssblue.com/podcast-guid
+            For full documentation on the "podcast:guid" tag: https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md#guid -->
+        <podcast:guid>565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062</podcast:guid>
+        <!-- The RSS image tag displays an image to aggregators digesting this feed. For a publisher feed, use a picture of the artist or band,
+            or the label's logo. Be sure CORS policy allows all origins and headers. -->
+        <image>
+            <url>https://pbs.twimg.com/profile_images/1566110862087278593/puLJTmxF_400x400.jpg</url>
+            <title>My Demu Band</title>
+            <link>https://ableandthewolf.com</link>
+        </image>
+        <!-- The "podcast:medium" tag is used to tell apps that this is a publisher feed and not an album. The tag below should remain unchanged.
+            More information is available here: https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md#medium -->
+        <podcast:medium>publisher</podcast:medium>
+        <!-- Each "podcast:remoteItem" tag links to one of your releases. Add one tag for every album or single. The "feedGuid" attribute is the
+            "podcast:guid" of the album feed, and the "feedUrl" attribute is the address where the album feed is hosted. The "medium" attribute is
+            the "podcast:medium" of the album feed, which is music for a Demu album. The example below points to the album from the feed.xml
+            template in this repo. Remember to add the matching "podcast:publisher" tag to each album feed, because the link only counts when it
+            goes both ways.
+            For more info see https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/tags/remote-item.md -->
+        <podcast:remoteItem medium="music" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
+    </channel>
+</rss>
