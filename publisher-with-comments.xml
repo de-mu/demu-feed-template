@@ -37,12 +37,18 @@
         <!-- The "podcast:medium" tag is used to tell apps that this is a publisher feed and not an album. The tag below should remain unchanged.
             More information is available here: https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md#medium -->
         <podcast:medium>publisher</podcast:medium>
+        <!-- The "podcast:person" tags in a publisher feed name the people behind the artist, band or label, such as the members of a band.
+            The "feedGuid" and "feedUrl" attributes link a member to their own person feed. The link only counts as confirmed when the person
+            feed also lists this publisher feed with a "rel" of member. See the person.xml template in this repo. PLEASE NOTE: these two
+            attributes and person feeds are a proposal and are not part of the namespace yet. See https://github.com/Podcastindex-org/podcast-namespace/discussions/800 -->
+        <podcast:person href="https://bowlafterbowl.com" img="https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg" group="writing" role="songwriter" feedGuid="86a27ba4-ef4f-5054-81b4-ae229715b3f1" feedUrl="https://example.com/person.xml">SirSpencer</podcast:person>
         <!-- Each "podcast:remoteItem" tag links to one of your releases. Add one tag for every album or single. The "feedGuid" attribute is the
             "podcast:guid" of the album feed, and the "feedUrl" attribute is the address where the album feed is hosted. The "medium" attribute is
             the "podcast:medium" of the album feed, which is music for a Demu album. The example below points to the album from the feed.xml
             template in this repo. Remember to add the matching "podcast:publisher" tag to each album feed, because the link only counts when it
-            goes both ways.
+            goes both ways. The "rel" attribute says how you relate to the release, and it must match the "rel" in the "podcast:publisher"
+            tag of the album feed. PLEASE NOTE: "rel" is a proposal and is not part of the namespace yet. See https://github.com/Podcastindex-org/podcast-namespace/pull/793
             For more info see https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/tags/remote-item.md -->
-        <podcast:remoteItem medium="music" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
+        <podcast:remoteItem medium="music" rel="artist" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
     </channel>
 </rss>

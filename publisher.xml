@@ -14,6 +14,7 @@
             <link>https://ableandthewolf.com</link>
         </image>
         <podcast:medium>publisher</podcast:medium>
-        <podcast:remoteItem medium="music" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
+        <podcast:person href="https://bowlafterbowl.com" img="https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg" group="writing" role="songwriter" feedGuid="86a27ba4-ef4f-5054-81b4-ae229715b3f1" feedUrl="https://example.com/person.xml">SirSpencer</podcast:person>
+        <podcast:remoteItem medium="music" rel="artist" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" />
     </channel>
 </rss>

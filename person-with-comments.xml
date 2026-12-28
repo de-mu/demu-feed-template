@@ -1,0 +1,50 @@
+<!-- This file is a "person feed". It is an RSS feed that stands for one human, such as a songwriter, a session player or a producer. It has
+     no songs in it. Instead, it lists the releases this person is credited on. When an album credits you with a "podcast:person" tag that
+     points here, and this feed lists that album back, apps can treat the credit as confirmed and show all of your work on one page.
+     Each person writes and hosts their own person feed. Do not make one for somebody else.
+     PLEASE NOTE: person feeds are a proposal and are not part of the namespace yet. Apps that do not know them will ignore this feed.
+     See https://github.com/Podcastindex-org/podcast-namespace/discussions/800 -->
+<rss xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+    <channel>
+        <!-- The "title" tag will contain your name as you want it shown in credits. -->
+        <title>SirSpencer</title>
+        <!-- This "description" tag can be updated to tell listeners about yourself. -->
+        <description>This feed is an example template XML file for a decentralized music (Demu) person feed. It stands for one person and links to the releases they are credited on. Replace the contents with your own details.</description>
+        <!-- The "link" tag holds the main link you want listeners to visit, such as a personal website or social profile. -->
+        <link>https://bowlafterbowl.com</link>
+        <!-- The "language" tag describes the language the feed is written in. See https://www.rssboard.org/rss-language-codes
+            for a full list of RSS Language codes. -->
+        <language>en</language>
+        <!-- The "generator" tag describes how this feed was created. If you're using this template, the only alteration you should make
+            to this tag is to add "by [Your Name Here]" after "Handcrafted" at the beginning -->
+        <generator>Handcrafted from Demu Open Source Template v0.1.1</generator>
+        <!-- The "lastBuildDate" refers to the last time the feed was "built". Update it each time you add a credit to the list below.
+            Date and time should be in RFC-822 format. -->
+        <lastBuildDate>Tue, 05 Sep 2023 00:20:33 -0500</lastBuildDate>
+        <!-- The "podcast:guid" tag serves as a Globally Unique ID for the person feed itself. It is generated the same way as the guid of an
+            album feed, from the url of this person feed. Every credit that links to you must use this same value in the "feedGuid" attribute
+            of its "podcast:person" tag.
+            For an easy way to generate your feed's correct podcast:guid, use this tool from RSS Blue: https://tools.rssblue.com/podcast-guid -->
+        <podcast:guid>86a27ba4-ef4f-5054-81b4-ae229715b3f1</podcast:guid>
+        <!-- The RSS image tag displays an image to aggregators digesting this feed. For a person feed, use a picture of yourself.
+            Be sure CORS policy allows all origins and headers. -->
+        <image>
+            <url>https://ableandthewolf.com/static/media/spencer.9d14ce10e9cb3ccfba6b.jpg</url>
+            <title>SirSpencer</title>
+            <link>https://bowlafterbowl.com</link>
+        </image>
+        <!-- The "podcast:medium" tag is used to tell apps that this is a person feed. The tag below should remain unchanged. -->
+        <podcast:medium>person</podcast:medium>
+        <!-- This "podcast:remoteItem" tag links you to a band you are a member of. It points to the publisher feed of the band, and the "rel" of
+            member says what the relation is. The publisher feed must name you back with a "podcast:person" tag that has your "feedGuid". If you
+            are not a member of a band with a publisher feed, remove this tag. PLEASE NOTE: a "rel" of member is our own suggestion. It is not
+            in the proposals linked above. -->
+        <podcast:remoteItem medium="publisher" rel="member" feedGuid="565f8c4f-f3f3-52eb-b8c2-7df7e5fa9062" feedUrl="https://example.com/publisher.xml" />
+        <!-- Each of these "podcast:remoteItem" tags lists one release that credits you. Add one tag for every album or single. The "feedGuid"
+            attribute is the "podcast:guid" of the album feed and the "feedUrl" attribute is the address where it is hosted. A tag like the one
+            below confirms your credits on the whole album. To confirm a credit on one track only, add an "itemGuid" attribute with the "guid" of
+            that track. The optional "role" and "group" attributes confirm the role as well, and they should match the "podcast:person" tag in
+            the album feed. PLEASE NOTE: "role" and "group" on this tag are our own suggestion. They are not in the proposals linked above. -->
+        <podcast:remoteItem medium="music" feedGuid="21377651-b449-5585-ac5d-4b70f2ede0f6" feedUrl="https://example.com/feed.xml" role="songwriter" group="writing" />
+    </channel>
+</rss>
